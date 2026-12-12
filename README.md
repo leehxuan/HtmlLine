@@ -2,7 +2,7 @@
 
 <img width="1266" height="397" alt="image" src="https://github.com/user-attachments/assets/93b43d2a-6a18-488b-a1fd-3e0e02702e48" />
 
-# HTML-Line
+# HTML-Line (Development has been paused)
 
 ### Introduction
 A Dancing Line simulator where you can import osu! beatmaps to generate tracks, letting players play their favorite songs and challenge their limits.<br />
@@ -30,7 +30,7 @@ There are still lots of bugs. If you find any, feel free to give feedback. bilib
 ![Size](https://img.shields.io/github/repo-size/leehxuan/html-line?label=Size&color=green)
 ![Updated](https://img.shields.io/github/last-commit/leehxuan/html-line?label=Updated&color=orange)
 
-#
+# HTML-Line (已暂停开发)
 
 ### 简介
 一个跳舞的线模拟器，可以导入 osu! 谱面来生成道路，以供玩家游玩自己喜爱的歌曲、挑战难度极限。<br />
@@ -58,7 +58,7 @@ bug 依旧很多，发现 bug 欢迎来反馈。哔哩哔哩视频: [BV11xj66vEE
 ![大小](https://img.shields.io/github/repo-size/leehxuan/html-line?label=大小&color=green)
 ![更新](https://img.shields.io/github/last-commit/leehxuan/html-line?label=更新&color=orange)
 
-#
+# HTML-Line (開発は一時停止中)
 
 ### 紹介
 踊る線のシミュレーターで、osu! の譜面をインポートして道を生成し、プレイヤーが自分の好きな曲を遊んだり、難易度の限界に挑戦したりできます。<br />
